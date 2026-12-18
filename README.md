@@ -1,8 +1,12 @@
 # InputFlow for kintone
 
+## [v1.1.2 のダウンロード](https://github.com/youtotto/inputflow/releases/tag/v1.1.2)
+
+初回設定ガイドを追加しました。ルールを作成し、きっかけになる項目と実行する処理を順に選べます。周りの設定を見ながら、枠で示された項目を操作できます。途中で閉じた場合も、設定画面の「設定ガイドを表示」から手順1に戻れます。
+
 InputFlow for kintoneは、入力ルール・明細ひな形・保存前入力チェックを無料で利用できるプラグインです。ルール一覧と自動入力の実行結果を確認でき、実際に値が変わった項目には入力中の印を表示します。1.1.0では、ログインユーザー・他の日付からの営業日計算・保存前の計算・日本の祝日の追加を使って、期限や通知日を入力できるようになりました（通知はkintone標準のリマインダーに任せます）。
 
-Releaseから `inputflow-for-kintone-1.1.0-free-bundle.zip` を取得して展開し、中の `inputflow-for-kintone-1.1.0-free-plugin.zip` をkintoneへ読み込んでください。PC版kintone向けです。詳しくは同梱の利用ガイドをご確認ください。
+Releaseから `inputflow-for-kintone-1.1.2-free-bundle.zip` を取得して展開し、中の `inputflow-for-kintone-1.1.2-free-plugin.zip` をkintoneへ読み込んでください。PC版kintone向けです。詳しくは同梱の利用ガイドをご確認ください。
 
 別アプリからの取り込みや別アプリへの登録・更新、ステータスを進めたときの入力はInputFlow Proの機能です。製品紹介：https://www.nestrec.com/inputflow
 
